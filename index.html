@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalized Constellation Map</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1>✨ Star Map Creator</h1>
+            <p class="subtitle">Design your personalized constellation</p>
+        </header>
+
+        <main class="main-content">
+            <!-- Controls Panel -->
+            <section class="controls-panel">
+                <div class="input-group">
+                    <label for="name1">First Name *</label>
+                    <input type="text" id="name1" placeholder="Enter first name" maxlength="20">
+                </div>
+
+                <div class="input-group">
+                    <label for="name2">Second Name (Optional)</label>
+                    <input type="text" id="name2" placeholder="Enter second name" maxlength="20">
+                </div>
+
+                <div class="input-group">
+                    <label for="date-input">Special Date (Optional)</label>
+                    <input type="date" id="date-input">
+                </div>
+
+                <div class="input-group">
+                    <label for="constellation-select">Constellation</label>
+                    <select id="constellation-select">
+                        <option value="random">Random (Based on Date)</option>
+                        <option value="orion">Orion (The Hunter)</option>
+                        <option value="ursa-major">Ursa Major (Big Dipper)</option>
+                        <option value="cassiopeia">Cassiopeia</option>
+                        <option value="leo">Leo (The Lion)</option>
+                        <option value="scorpius">Scorpius</option>
+                        <option value="cygnus">Cygnus (The Swan)</option>
+                        <option value="gemini">Gemini (The Twins)</option>
+                        <option value="taurus">Taurus (The Bull)</option>
+                        <option value="draco">Draco (The Dragon)</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="theme-select">Background Theme</label>
+                    <select id="theme-select">
+                        <option value="deep-space">Deep Space</option>
+                        <option value="purple-galaxy">Purple Galaxy</option>
+                        <option value="midnight-blue">Midnight Blue</option>
+                        <option value="rose-nebula">Rose Nebula</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="star-density">Background Stars</label>
+                    <input type="range" id="star-density" min="50" max="400" value="200">
+                    <span class="range-value" id="density-value">200</span>
+                </div>
+
+                <div class="input-group">
+                    <label for="star-color">Star Color</label>
+                    <select id="star-color">
+                        <option value="white">Pure White</option>
+                        <option value="warm">Warm White</option>
+                        <option value="blue">Ice Blue</option>
+                        <option value="gold">Golden</option>
+                    </select>
+                </div>
+
+                <div class="button-group">
+                    <button id="generate-btn" class="btn btn-primary">
+                        <span class="btn-icon">✦</span>
+                        Generate Constellation
+                    </button>
+                    <button id="download-btn" class="btn btn-secondary" disabled>
+                        <span class="btn-icon">↓</span>
+                        Download as PNG
+                    </button>
+                </div>
+            </section>
+
+            <!-- Canvas Container -->
+            <section class="canvas-section">
+                <div class="canvas-wrapper">
+                    <canvas id="star-canvas" width="1080" height="1080"></canvas>
+                    <div class="canvas-placeholder" id="placeholder">
+                        <div class="placeholder-content">
+                            <span class="placeholder-icon">✨</span>
+                            <p>Enter names and click generate to create your star map</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <p>Made with love for the stars above ✨</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
